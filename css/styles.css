@@ -247,6 +247,42 @@ section {
   color: var(--texto-suave);
 }
 
+/* ---------- Novedades y gráficos ---------- */
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.chart {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.chart img {
+  width: 100%;
+  aspect-ratio: 775 / 300;
+  object-fit: contain;
+  background: #fff;
+}
+
+.chart figcaption {
+  padding: 0.9rem 1rem 1.1rem;
+}
+
+.chart figcaption strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.chart figcaption p {
+  font-size: 0.88rem;
+  color: var(--texto-suave);
+}
+
 /* ---------- Historia ---------- */
 .story {
   background: var(--primario-suave);
